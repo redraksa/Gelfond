@@ -1,0 +1,16 @@
+*.exe
+*.obj
+x64/
+.vs/
+/packages/
+*.lib
+*.dll
+*.so
+*.a
+*.vcxproj.user
+*.suo
+*.user
+Debug/
+Release/
+x64/
+.vs/
